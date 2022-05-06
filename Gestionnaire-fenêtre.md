@@ -122,6 +122,10 @@ Affiche la fenêtre donnée en argument
 **getWindow(String)**\
 Récupères l'instance de la fenêtre donnée en argument
 
+**resetWindow(String)**\
+Réinitialise la fenêtre donnée en argument
+> `Exception` en cas d'erreur, traiter avec try/catch()
+
 **close()**\
 Ferme la fenêtre (`JFrame`), soit l'application
 
