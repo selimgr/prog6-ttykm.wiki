@@ -1,6 +1,6 @@
 ## Introduction
 Cette page regroupe un ensemble de mini tutoriel sur la gestion des fenêtres.
-Vous retrouverez en bas de page l'ensemble des méthodes utiles ainsi que leurs descriptions, effets.
+Vous retrouverez également une description des méthodes etc
 
 Table des matières:
 * [Introduction](#Introduction)
