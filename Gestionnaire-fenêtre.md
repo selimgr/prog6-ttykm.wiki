@@ -1,8 +1,5 @@
 ## Introduction
-Cette page regroupe un ensemble de mini tutoriel sur la gestion des fenêtres.
-Vous retrouverez également une description des méthodes etc
 
-Table des matières:
 * [Introduction](#Introduction)
   * [Initialisation du gestionnaire](#Initialisation)
   * [Création d'une fenêtre](#Création-dune-fenêtre)
@@ -13,7 +10,6 @@ Table des matières:
 ### Initialisation
 La classe `FenetreGraphique` correspond au gestionnaire des fenêtres.\
 Elle prends en argument dans son constructeur le nom de la fenêtre qui sera affichée par défaut.\
-Celle-ci s'initialise ainsi:
 ```java
 FenetreGraphique fg = new FenetreGraphique("fenetre_par_defaut");
 ```
@@ -34,8 +30,8 @@ Enfin, il n'y à plus qu'à démarrer l'affichage:
 SwingUtilities.invokeLater(fg);
 ```
 
-Votre fenêtre (ici, `fenetre_par_defaut`) devrait s'afficher à l'écran. 
-En cas d'erreur, un message sur la sortie d'erreur est affiché tel que `NoSuchWindow` en cas de tentative d'affiche de fenêtre inexistante.
+La fenêtre (ici, `fenetre_par_defaut`) devrait s'afficher à l'écran. 
+En cas d'erreur, un message sur la sortie d'erreur est affiché.
 
 ***
 
@@ -93,7 +89,7 @@ public class MaFenetre extends InterfaceGraphique {
     }
 }
 ```
-Cette fenêtre est intitulée `Ma fenêtre`, de taille `400x400px` et comporte 2 boutons: `monBouton` et `boutonExit`.
+La fenêtre est intitulée `Ma fenêtre`, de taille `400x400px` et comporte 2 boutons: `monBouton` et `boutonExit`.
 
 Le premier bouton affiche la fenêtre `fenetre2` lors qu'on clique dessus grâce à la méthode `setCurrentWindow()` depuis `getFg()`, qui récupère l'instance du gestionnaire des fenêtres.\
 Avant de l'afficher, elle appelle la fonction `maFonction()` depuis `fenetre2`.
