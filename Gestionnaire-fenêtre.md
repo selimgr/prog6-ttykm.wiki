@@ -3,8 +3,9 @@ Cette page regroupe un ensemble de mini tutoriel sur la gestion des fenêtres.
 Vous retrouverez en bas de page l'ensemble des méthodes utiles ainsi que leurs descriptions, effets.
 
 Table des matières:
-* [Initialisation du gestionnaire](#Initialisation)
-* [Création d'une fenêtre](#Création-dune-fenêtre)
+* [Introduction](#Introduction)
+  * [Initialisation du gestionnaire](#Initialisation)
+  * [Création d'une fenêtre](#Création-dune-fenêtre)
 * [Description des méthodes](#Description-des-méthodes)
 
 ***
