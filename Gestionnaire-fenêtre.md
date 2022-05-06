@@ -11,15 +11,16 @@ Table des matières:
 ***
 
 ### Initialisation
-La classe `FenetreGraphique` correspond au gestionnaire des fenêtres. Celle-ci s'initialise ainsi:
+La classe `FenetreGraphique` correspond au gestionnaire des fenêtres.\
+Elle prends en argument dans son constructeur le nom de la fenêtre qui sera affichée par défaut.\
+Celle-ci s'initialise ainsi:
 ```java
 FenetreGraphique fg = new FenetreGraphique("fenetre_par_defaut");
 ```
-Elle prends en argument dans son constructeur le nom de la fenêtre qui sera affichée par défaut.
+On y ajoute à ce gestionnaire notre fenêtre souhaitée.
 ```java
 fg.addWindow("fenetre_par_defaut", new MaFenetre());
 ```
-On y ajoute à ce gestionnaire notre fenêtre souhaitée.
 On peut en ajouter **plusieurs**:
 ```java
 fg.addWindow("fenetre2", new UneAutreFenetre());
