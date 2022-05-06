@@ -159,7 +159,7 @@ Défini la taille de la fenêtre
 **setFg(FenetreGraphique)**\
 Lie la fenêtre au gestionnaire (**inutile** d'y toucher)
 
-**getWindowTitle()|getWindowSize()|getFg()|getFrame()**\
+**getWindowTitle() | getWindowSize() | getFg() | getFrame()**\
 Getters pour le titre de la fenêtre, taille, gestionnaire ou encore composante fenêtre (JFrame)
 > Retourne `String` | `Dimension` | `FenetreGraphique` | `JFrame`
 
